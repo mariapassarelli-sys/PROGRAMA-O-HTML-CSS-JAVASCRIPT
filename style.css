@@ -1,0 +1,194 @@
+/* RESET */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* CONFIGURAÇÕES GERAIS */
+body {
+    font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #f4f8f2;
+    color: #333;
+    line-height: 1.6;
+}
+
+/* CONTAINER */
+.container {
+    width: 90%;
+    max-width: 1000px;
+    margin: auto;
+}
+
+/* CABEÇALHO */
+#header-principal {
+    background: linear-gradient(
+        rgba(0, 100, 0, 0.75),
+        rgba(34, 139, 34, 0.75)
+    ),
+    url("https://images.unsplash.com/photo-1500382017468-9049fed747ef?auto=format&fit=crop&w=1600&q=80");
+
+    background-size: cover;
+    background-position: center;
+    color: white;
+    text-align: center;
+    padding: 80px 20px;
+}
+
+#header-principal h1 {
+    font-size: 2.8rem;
+    margin-bottom: 15px;
+}
+
+#header-principal p {
+    font-size: 1.2rem;
+    max-width: 700px;
+    margin: auto;
+}
+
+/* SEÇÕES */
+section {
+    background: white;
+    margin: 30px 0;
+    padding: 30px;
+    border-radius: 15px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+}
+
+section h2 {
+    color: #2e7d32;
+    margin-bottom: 20px;
+    border-left: 5px solid #4caf50;
+    padding-left: 12px;
+}
+
+/* TEXTO */
+p {
+    margin-bottom: 15px;
+}
+
+/* FORMULÁRIO */
+#form-simulador {
+    display: flex;
+    flex-direction: column;
+    gap: 18px;
+}
+
+.campo {
+    display: flex;
+    flex-direction: column;
+}
+
+label {
+    font-weight: 600;
+    margin-bottom: 6px;
+    color: #2d572c;
+}
+
+input {
+    padding: 12px;
+    border: 2px solid #d6e4d3;
+    border-radius: 8px;
+    font-size: 1rem;
+    transition: 0.3s;
+}
+
+input:focus {
+    outline: none;
+    border-color: #4caf50;
+    box-shadow: 0 0 8px rgba(76, 175, 80, 0.3);
+}
+
+/* BOTÃO */
+#btn-calcular {
+    background-color: #2e7d32;
+    color: white;
+    border: none;
+    padding: 14px;
+    border-radius: 8px;
+    font-size: 1rem;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+#btn-calcular:hover {
+    background-color: #1b5e20;
+    transform: translateY(-2px);
+}
+
+#btn-calcular:active {
+    transform: translateY(0);
+}
+
+/* RESULTADO */
+#resultado {
+    margin-top: 25px;
+    padding: 20px;
+    border-radius: 10px;
+    font-weight: bold;
+    text-align: center;
+    font-size: 1.1rem;
+}
+
+/* CLASSES DE STATUS */
+.sustentavel {
+    background-color: #e8f5e9;
+    color: #1b5e20;
+    border: 2px solid #66bb6a;
+}
+
+.moderado {
+    background-color: #fff8e1;
+    color: #f57f17;
+    border: 2px solid #fbc02d;
+}
+
+.critico {
+    background-color: #ffebee;
+    color: #b71c1c;
+    border: 2px solid #ef5350;
+}
+
+/* OCULTAR ELEMENTOS */
+.escondido {
+    display: none;
+}
+
+/* RODAPÉ */
+footer {
+    background-color: #1b5e20;
+    color: white;
+    text-align: center;
+    padding: 20px;
+    margin-top: 40px;
+}
+
+/* RESPONSIVIDADE */
+@media (max-width: 768px) {
+    #header-principal {
+        padding: 60px 20px;
+    }
+
+    #header-principal h1 {
+        font-size: 2rem;
+    }
+
+    #header-principal p {
+        font-size: 1rem;
+    }
+
+    section {
+        padding: 20px;
+    }
+}
+
+@media (max-width: 480px) {
+    #header-principal h1 {
+        font-size: 1.7rem;
+    }
+
+    #btn-calcular {
+        width: 100%;
+    }
+}
